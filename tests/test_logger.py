@@ -3,7 +3,7 @@ import time
 import pytest
 
 from moto import mock_s3
-from logger import S3StreamLogger
+from s3_stream_logger import S3StreamLogger
 
 def _setup_module():
     global s3
